@@ -1,0 +1,36 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python .github/copilot/hooks/session_start.py",
+        "windows": ".\\venv\\Scripts\\python.exe .github/copilot/hooks/session_start.py",
+        "timeout": 30
+      }
+    ],
+    "PreToolUse": [
+      {
+        "type": "command",
+        "command": "python .github/copilot/hooks/pre_tool_use.py",
+        "windows": ".\\venv\\Scripts\\python.exe .github/copilot/hooks/pre_tool_use.py",
+        "timeout": 15
+      }
+    ],
+    "PostToolUse": [
+      {
+        "type": "command",
+        "command": "python .github/copilot/hooks/post_tool_use.py",
+        "windows": ".\\venv\\Scripts\\python.exe .github/copilot/hooks/post_tool_use.py",
+        "timeout": 15
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python .github/copilot/hooks/session_end.py",
+        "windows": ".\\venv\\Scripts\\python.exe .github/copilot/hooks/session_end.py",
+        "timeout": 30
+      }
+    ]
+  }
+}
